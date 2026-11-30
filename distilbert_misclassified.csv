@@ -1,0 +1,31 @@
+review_text,label,actual,predicted,confidence
+Too much advertisement,negative,0,1,0.58920646
+Thought it was going to be more pattern and project ideas. Instead it is full of too much editorials and stories.,negative,0,1,0.5171285
+Too many commercial advertisements and not enough detailed stories,negative,0,1,0.5152838
+Not a lot of pictures or articles too many advertisements to enjoy magazine.,negative,0,1,0.72695684
+Hard to page through,negative,0,1,0.56679416
+"Too much politics, too little men's fashion.",negative,0,1,0.8264268
+Always shows up half way through the Grand Slam.  Be nice if it could come prior to !!!!!!!!,negative,0,1,0.6964686
+"More product or service advertisement than useful, interesting learning material. Reminds me why I read books, not magazines...",negative,0,1,0.71026814
+"mot for me, just coin prices, not to much about coins",negative,0,1,0.51501507
+"I usually thumb through Bicycling mag., but i read the MTB supplimental from front to back.",positive,1,0,0.64342415
+TO MANY ADVERTISEMENTS.,negative,0,1,0.6430141
+The Sports Illustrated magazine came just in time so we didn't miss any issues.  Thanks.  Cheaper than renewing elsewhere.,positive,1,0,0.5173402
+Keep track in your checkbook and write down when you first get your first reader's digest.  You won't get a full year.,negative,0,1,0.5807833
+I haven't read PM in a few years. Not as good as it use to be. I use to have better content.,negative,0,1,0.7554446
+What's there not to love?,positive,1,0,0.66920596
+great deal---52 issues for under $34...can't beat that.  also the first issue came less than 30 days after i placed the order which was a plus!,positive,1,0,0.66242516
+Too many adds.,negative,0,1,0.87606996
+Who could not love this magazine?,positive,1,0,0.6745015
+There are an amazing amount of tobacco ads in this magazine. I expected better content.,negative,0,1,0.6451582
+Dcor much too modern to suit my taste.,negative,0,1,0.55187047
+"I've wanted this magazine for 6 months, and finally splurged and got it.
+
+I love reading this magazine each week!  Puts all other news magazines to SHAME!",positive,1,0,0.8191843
+STICK WITH THE MAGAZINE.  FINE PRINT ON (SO CALLED CLUB) COST YOU BIG BUCKS.,negative,0,1,0.61514014
+My husband didn't enjoy it.,negative,0,1,0.5535967
+Filled with envy about some of the jobs that are inferred by reviews etc...love the equipment  reviews...,positive,1,0,0.5503208
+All advertisement few articles.  Boating is my life but I want to be inform not just see pictures of products,negative,0,1,0.5153953
+"Used to love this magazine, now its more advertisements then anything else.",negative,0,1,0.8092411
+All / too many ads,negative,0,1,0.63527554
+I always get good information from this magazine.  I saw the magazine at my vet's office.  I felt guilty tearing out articles so ordered it myself.,positive,1,0,0.6103685
